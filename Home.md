@@ -18,6 +18,6 @@
 ## Design
 
 
-### Sample catalog
+### Samples
 * Buttons
 * Texts
