@@ -17,6 +17,9 @@
 
 ## Design
 
+### Views
+* Prototype
+* Views specs
 
 ### Samples
 * Buttons
