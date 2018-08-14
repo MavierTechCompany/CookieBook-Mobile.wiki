@@ -19,5 +19,5 @@
 
 
 ### Sample catalog
-*Buttons
-*Texts
+* Buttons
+* Texts
