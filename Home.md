@@ -17,4 +17,7 @@
 
 ## Design
 
+
 ### Sample catalog
+*Buttons
+*Texts
