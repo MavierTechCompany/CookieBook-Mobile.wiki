@@ -1,20 +1,18 @@
-### General
+## General
 * Researches
 
 ***
+
+## Application
 
 ### Views
 * Login view
 * Registration view
 
-***
-
-### Validators
-* Login validation
-* Registration validation
-
-***
-
-### Working with WebAPI
+### Mechanisms
 * Login mechanism
 * Registration mechanism
+
+***
+
+## Design
