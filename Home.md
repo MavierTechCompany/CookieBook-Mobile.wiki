@@ -22,5 +22,5 @@
 * [Views specs](https://xd.adobe.com/spec/9a2ebcfd-25a2-4e69-5e62-bea6f530b55c-ec1f/)
 
 ### UX
-* General UX properties
+* [General UX properties](General-UX)
   * [Login UX properties](Login-UX)
