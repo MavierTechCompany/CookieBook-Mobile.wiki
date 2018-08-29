@@ -1,1 +1,2 @@
-* The application remembers the login that was last entered
+* Login form remembers the login that was last entered
+* User 
